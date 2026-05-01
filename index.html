@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithish - Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        @keyframes glitter {
+            0%, 100% {
+                text-shadow: 
+                    0 0 5px rgba(251, 191, 36, 0.5),
+                    0 0 10px rgba(168, 85, 247, 0.3);
+            }
+            25% {
+                text-shadow: 
+                    0 0 8px rgba(168, 85, 247, 0.4),
+                    0 0 15px rgba(251, 191, 36, 0.2);
+            }
+            50% {
+                text-shadow: 
+                    0 0 12px rgba(251, 191, 36, 0.4),
+                    0 0 20px rgba(168, 85, 247, 0.25);
+            }
+            75% {
+                text-shadow: 
+                    0 0 8px rgba(168, 85, 247, 0.3),
+                    0 0 15px rgba(251, 191, 36, 0.2);
+            }
+        }
+
+        @keyframes colorChange {
+            0% { color: #a855f7; }
+            25% { color: #fbbf24; }
+            50% { color: #60a5fa; }
+            75% { color: #c084fc; }
+            100% { color: #a855f7; }
+        }
+
+        .glitter-title {
+            animation: glitter 1.5s ease-in-out infinite, colorChange 5s ease-in-out infinite;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <header class="parent-div">
+        <h3><strong>NITHISH</strong> DEV</h3>
+        <ul style="margin-left: auto;">
+            <li><a class="home" href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./linkdin.html">Projects</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </header>
+    
+    <main>
+        <img class="user" src="./img.jpg" alt="Nithish">
+        <div class="content">
+            <h1 style="font-size: 48px;">Hi, I'm <span>Nithish Bharathi</span></h1>
+            <h1 class="glitter-title">Full Stack Developer</h1>
+
+            <div style="margin-top: 40px;">
+                <a href="./contact.html" style="font-size: 18px; padding: 12px 40px; background: linear-gradient(135deg, #a855f7, #fbbf24); color: #fff; border: none;">Get In Touch</a>
+            </div>
+        </div>
+    </main>
+    
+</body>
+</html>
+            
+            <div class="skills">
+                <h3>Frontend Skills</h3>
+                <p>HTML5, CSS3, JavaScript, React, Responsive Design</p>
+            </div>
+            
+            <div class="skills" style="border-left-color: #00d4ff; margin-top: 20px;">
+                <h3>Backend Skills</h3>
+                <p>Node.js, Express, Databases, API Development</p>
+            </div>
+
+            <div style="margin-top: 40px;">
+                <a href="./contact.html" style="font-size: 18px; padding: 12px 40px; background: linear-gradient(135deg, #a855f7, #fbbf24); color: #fff; border: none;">Get In Touch</a>
+            </div>
+        </div>
+    </main>
+    
+</body>
+</html>
